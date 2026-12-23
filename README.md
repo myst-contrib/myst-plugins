@@ -26,6 +26,7 @@ This is (as yet) a non-official repository for MyST plugins.
 | hypothesis | Enables hypothesis in the entire project | transform | change esm in hypothesis.mjs | tested | Freek Pols | - |
 | myst-annotate | Private, local highlighting (five colours, layered) and annotation (Markdown + math) of page text, with copy buttons and a sidebar for annotations, highlights and page notes; everything stays in the reader's browser | transform (anywidget) | Browser with the CSS Custom Highlight API | in development | Grady Dillon (@gradill22) | [Link](https://github.com/gradill22/myst-annotate/releases/download/v0.2.1/myst-annotate.mjs) |
 | [myst-slides](https://github.com/afeld/myst-slides) | Publishes reveal.js slides for notebooks with slide metadata and adds a "View as slides" link to each notebook's page | transform | nbconvert | in development | Aidan Feldman | - |
+| [myst-plandalf](https://github.com/plandalf/myst-plandalf) | Adds a Buy button, an inline checkout and a deadline timer to HTML pages | directive (anywidget) | a [Plandalf](https://plandalf.com) account; loads its checkout script in the browser | in development | Plandalf | [Link](https://github.com/plandalf/myst-plandalf/releases/download/v1.0.0/myst-plandalf.mjs) |
 
 ## Contribute
 We welcome new plugins! To share your plugin, please fork this repository, add your plugin, update the gallery table below and include an example page to demonstrate its output (note that the toc is in the toc.yml file), then submit a pull request. Edits and improvements to existing plugins are also encouraged.
